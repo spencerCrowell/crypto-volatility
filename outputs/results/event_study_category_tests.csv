@@ -1,0 +1,6 @@
+test,comparison,statistic,p_value,p_holm
+Kruskal-Wallis (all categories),all,1.1735813093232537,0.5561091702352292,
+One-way ANOVA (all categories),all,0.5841772988010268,0.5578754900039192,
+Mann-Whitney U (pairwise),influencer vs regulatory,23384.0,0.3032528127372369,0.9097584382117108
+Mann-Whitney U (pairwise),influencer vs security_hack,20178.0,0.43570651741427213,0.9097584382117108
+Mann-Whitney U (pairwise),regulatory vs security_hack,20973.0,0.771320980508882,0.9097584382117108

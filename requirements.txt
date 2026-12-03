@@ -1,0 +1,14 @@
+pandas
+pyarrow
+pyspark
+scipy
+statsmodels
+arch
+requests
+python-dotenv
+matplotlib
+seaborn
+plotly
+jupyter
+pytest
+gdeltdoc

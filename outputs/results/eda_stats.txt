@@ -1,0 +1,11 @@
+Daily table: 7322 rows, 2018-01-01 -> 2023-10-01
+Per coin: days, mean daily rv, annualized, return skew, excess kurtosis, |return|>3 sd days, IQR-rule outliers
+  BTC: 2093 days, mean rv 0.0347, annualized 0.66, skew -1.25, excess kurtosis 17.04, >3sd 30, IQR outliers 189
+  ETH: 2093 days, mean rv 0.0430, annualized 0.82, skew -1.13, excess kurtosis 12.87, >3sd 28, IQR outliers 132
+  SOL: 1147 days, mean rv 0.0686, annualized 1.31, skew -0.28, excess kurtosis 6.85, >3sd 20, IQR outliers 63
+  ADA: 1989 days, mean rv 0.0531, annualized 1.01, skew -0.27, excess kurtosis 7.07, >3sd 28, IQR outliers 127
+Lead-lag: corr(coverage on day t, volatility on day t+k), detrended; k<0 means volatility came earlier
+  BTC: k=-3: -0.03, k=-2: -0.00, k=-1: +0.05, k=0: +0.11, k=1: +0.03, k=2: +0.00, k=3: -0.00 | peak at k=0
+  ETH: k=-3: -0.04, k=-2: -0.01, k=-1: +0.05, k=0: +0.11, k=1: +0.05, k=2: +0.02, k=3: +0.01 | peak at k=0
+  SOL: k=-3: +0.03, k=-2: +0.06, k=-1: +0.07, k=0: +0.06, k=1: +0.03, k=2: +0.01, k=3: +0.01 | peak at k=-1
+  ADA: k=-3: +0.01, k=-2: +0.03, k=-1: +0.05, k=0: +0.11, k=1: +0.05, k=2: +0.04, k=3: +0.04 | peak at k=0

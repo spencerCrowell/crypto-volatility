@@ -1,0 +1,27 @@
+Parquet schema (data/parquet/klines_1m, partitioned by symbol, year):
+root
+ |-- open: double (nullable = true)
+ |-- high: double (nullable = true)
+ |-- low: double (nullable = true)
+ |-- close: double (nullable = true)
+ |-- volume: double (nullable = true)
+ |-- quote_volume: double (nullable = true)
+ |-- trade_count: long (nullable = true)
+ |-- taker_buy_base_volume: double (nullable = true)
+ |-- taker_buy_quote_volume: double (nullable = true)
+ |-- coin: string (nullable = true)
+ |-- open_ts: timestamp (nullable = true)
+ |-- close_ts: timestamp (nullable = true)
+ |-- month: integer (nullable = true)
+ |-- symbol: string (nullable = true)
+ |-- year: integer (nullable = true)
+
+
+raw csv rows: 10719800
+parquet rows: 10719800
+duplicate rows removed: 0
+
+ADAUSDT: 2908436 rows, 2018-04-17 04:02 -> 2023-10-31 23:59
+BTCUSDT: 3059135 rows, 2018-01-01 00:00 -> 2023-10-31 23:59
+ETHUSDT: 3059134 rows, 2018-01-01 00:00 -> 2023-10-31 23:59
+SOLUSDT: 1693095 rows, 2020-08-11 06:00 -> 2023-10-31 23:59

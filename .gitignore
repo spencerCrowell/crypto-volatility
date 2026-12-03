@@ -1,0 +1,49 @@
+# --- Data (large, reproducible; never commit) ---
+data/
+
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Spark / Hadoop local artifacts ---
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc
+.part-*.crc
+checkpoint/
+
+# --- Scratch files at the project root (e.g. the Spark smoke test output) ---
+smoke_test_parquet/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Old files ---
+_archive/

@@ -1,0 +1,5 @@
+Minute-level gaps (candles missing between consecutive rows):
+ADAUSDT: 27 gaps, 5882 missing minutes, longest 600 min
+BTCUSDT: 31 gaps, 8065 missing minutes, longest 2010 min
+ETHUSDT: 31 gaps, 8066 missing minutes, longest 2010 min
+SOLUSDT: 11 gaps, 1425 missing minutes, longest 284 min

@@ -1,0 +1,35 @@
+Split: train <= 2020-12-31, validation <= 2021-12-31, test after. Rows: {'train': 3169, 'validation': 1460, 'test': 2552}
+
+Test-set metrics (log next-day realized volatility):
+               model       feature_set   rmse    mae     r2                      best_params
+baseline_persistence                 - 0.3472 0.2603 0.6269                                -
+  baseline_7day_mean                 - 0.3520 0.2638 0.6165                                -
+              linear        price_only 0.3168 0.2377 0.6894                {'regParam': 0.1}
+              linear price_plus_events 0.3144 0.2357 0.6941                {'regParam': 0.1}
+       random_forest        price_only 0.3342 0.2467 0.6542 {'maxDepth': 6, 'numTrees': 100}
+       random_forest price_plus_events 0.3336 0.2462 0.6555 {'maxDepth': 6, 'numTrees': 100}
+                 gbt        price_only 0.3493 0.2576 0.6224  {'maxDepth': 2, 'maxIter': 100}
+                 gbt price_plus_events 0.3296 0.2444 0.6638  {'maxDepth': 2, 'maxIter': 100}
+
+Do event features help? (positive = lower squared error with events; block bootstrap 95% CI)
+        model  mse_price_only_minus_with_events  ci95_low  ci95_high  events_help_significantly
+       linear                           0.00153   0.00090    0.00219                       True
+random_forest                           0.00042  -0.00085    0.00145                      False
+          gbt                           0.01338   0.00722    0.02024                       True
+
+GBT price_plus_events: test RMSE by coin
+symbol
+ADAUSDT    0.2693
+BTCUSDT    0.4043
+ETHUSDT    0.3386
+SOLUSDT    0.2896
+
+GBT price_plus_events top feature importances:
+  log_rv: 0.586
+  log_rv_mean_30: 0.101
+  log_rv_mean_7: 0.100
+  abs_return: 0.058
+  log_events_3d: 0.038
+  log_park: 0.030
+  log_volume: 0.021
+  log_n_security_hack: 0.013
